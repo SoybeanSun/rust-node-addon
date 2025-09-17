@@ -1,0 +1,13 @@
+# Cargo.toml
+[package]
+name = "rust-node-addon"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]  # 编译为动态链接库（.node 本质是动态库）
+
+[dependencies]
+napi = { version = "2.14.0", features = ["tokio_rt"] }  # 核心依赖
+napi-derive = "2.14.0"  # 提供 #[napi] 宏
+tokio = { version = "1.0", features = ["full"] }  # 用于异步任务（可选）

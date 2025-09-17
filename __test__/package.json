@@ -1,0 +1,19 @@
+{
+  "name": "rust-test",
+  "type": "commonjs",
+  "version": "1.0.0",
+  "main": "src/main/index.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "electron": "^34.5.8"
+  },
+  "dependencies": {
+    "uiohook-napi": "^1.5.4"
+  }
+}
